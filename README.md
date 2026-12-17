@@ -2,7 +2,7 @@
 
 A secure, role-based, end-to-end Online Voting System built with **React.js, Node.js, Express.js, MySQL, JWT, and bcrypt**.
 
-## 📌 Technology Stack
+## Technology Stack
 - **Frontend**: React.js 18, React Router v6, Axios, Responsive Modern CSS, Context API.
 - **Backend**: Node.js v22+, Express.js (Layered Architecture: Routes → Controllers → Services → Models → MySQL).
 - **Database**: MySQL 8.0+ (InnoDB, Foreign Key Cascades, `UNIQUE` composite constraints, ACID Transactions).
@@ -10,7 +10,7 @@ A secure, role-based, end-to-end Online Voting System built with **React.js, Nod
 
 ---
 
-## 📂 Project Architecture
+## Project Architecture
 
 ```
 online-voting-system/
@@ -72,7 +72,7 @@ online-voting-system/
 
 ---
 
-## 🚀 Quick Setup & Execution Guide
+## Quick Setup & Execution Guide
 
 ### 1. Database Setup (MySQL)
 Open MySQL CLI or MySQL Workbench:
@@ -102,7 +102,7 @@ Frontend will run on `http://localhost:5173`.
 
 ---
 
-## 🔑 Default Credentials for Viva & Testing
+## Default Credentials for Testing
 
 | Role | Email | Password | Voter ID Card |
 |---|---|---|---|
@@ -112,7 +112,7 @@ Frontend will run on `http://localhost:5173`.
 
 ---
 
-## 🔒 Crucial Security Mechanisms
+## Crucial Security Mechanisms
 
 1. **One-Person-One-Vote Prevention**:
    - **Database Level**: `CONSTRAINT uk_voter_election UNIQUE (voter_id, election_id)` in the `votes` table prevents duplicate entries even under concurrent race conditions.
