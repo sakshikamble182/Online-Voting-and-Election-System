@@ -1,0 +1,16 @@
+{
+  "name": "online-voting-system-root",
+  "version": "1.0.0",
+  "description": "Root orchestrator for Online Voting System",
+  "scripts": {
+    "clean": "node clean-ports.js",
+    "predev": "node clean-ports.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "concurrently --kill-others -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

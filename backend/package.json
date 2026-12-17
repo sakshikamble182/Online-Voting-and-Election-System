@@ -1,0 +1,21 @@
+{
+  "name": "online-voting-backend",
+  "version": "1.0.0",
+  "description": "Production-ready REST API backend for Online Voting System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["voting", "election", "express", "mysql", "jwt"],
+  "author": "Final Year B.Tech CSE",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.9.7"
+  }
+}
